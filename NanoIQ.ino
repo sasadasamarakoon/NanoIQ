@@ -4,6 +4,7 @@
 #include <nrf.h>
 #include "pbch.h"
 #include "sib.h"
+#include "baseband.h"
 #include "prach.h"
 #include "wired.h"
 #include "model.h"
@@ -324,6 +325,7 @@ static void getSlot(int mhz,int rv){
   uint32_t delta=rv<4?5000+20000*rv-10:((rv-4)*1000+159990)%160000;
   uint32_t period=rv<4?80000:160000;
   scheduled=epoch+delta+((rel+period+3000-delta)/period)*period;
+  scheduled-=int32_t(int64_t(scheduled-epoch)*nanoiq::offsetHz/2392500000LL);
   timed=true;
   unsigned elapsed,amount;
   if(!acquire(mhz,elapsed,amount)){timed=false;Serial.println("ERR IQ");return;}

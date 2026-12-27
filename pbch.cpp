@@ -8,7 +8,7 @@
 #endif
 #include "baseband.h"
 #include "gold.h"
-namespace nanoiq { C bb[2048]; }
+namespace nanoiq { int offsetHz=0; C bb[2048]; }
 namespace pbch {
 using nanoiq::C;
 using nanoiq::bb;
@@ -211,6 +211,15 @@ bool readBlock(const uint32_t *raw,Result &r){
     int pos=locate(r.score);
     r.position=pos;
     if(r.score<.30f) return false;
+    float best=-1;
+    int hz=0;
+    for(int f=-6000;f<=6000;f+=1000){
+        C z={},w={1,0},d=rot(-6.283185307f*f/2000000);
+        for(int j=0;j<133;j++){z=z+bb[pos+j]*syncRef[j]*w;w=w*d;}
+        if(z.power()>best){best=z.power();hz=f;}
+    }
+    C w={1,0},d=rot(-6.283185307f*hz/2000000);
+    for(int i=0;i<2048;i++){bb[i]=bb[i]*w;w=w*d;}
     selectPCI(cell);
     transform(pos);
     float phase=estimate();
@@ -220,6 +229,7 @@ bool readBlock(const uint32_t *raw,Result &r){
         equalize(phase,ports);
         for(int q=0;q<4;q++) if(viterbi(q,ports,r)) hits++;
     }
+    if(hits==1)nanoiq::offsetHz=hz;
     return hits==1;
 }
 // DFT of the 62 sync tones, at 2 MS/s. An early window stays in the CP.

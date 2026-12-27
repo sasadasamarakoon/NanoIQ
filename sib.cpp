@@ -40,6 +40,8 @@ static void transform(const uint32_t *raw,int late){
             bb[(i-24)/8]=v;
         }
     }
+    C ph={1,0},step=rot(-6.283185307f*nanoiq::offsetHz/2000000);
+    for(int i=0;i<2048;i++){bb[i]=bb[i]*ph;ph=ph*step;}
     for(int l=0;l<14;l++){
         float start=(10-late-2)*2+1000*(l/7)+(160+2192*(l%7))/15.36f;
         int t=int(floorf(start+.5f));

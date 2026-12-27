@@ -23,6 +23,11 @@ def extract(x,f,err):
     mask=abs(k)<300
     starts=16*(pos+np.repeat([0,500],7))+(160+2192*(np.arange(14)%7))/1.92
     a=np.rint(starts).astype(int)
+    # Cyclic prefix phase gives residual carrier error after the nominal IF.
+    cp=a[:,None]+np.arange(-25,18)
+    cp=cp[(cp>=0)&(cp+1067<len(x))]
+    off=np.angle(np.vdot(x[cp],x[cp+1067])*np.exp(-2j*np.pi*(2393.5-f)/.015))*15000/(2*np.pi)
+    x=x*np.exp(-2j*np.pi*off*np.arange(len(x))/16e6)
     g=np.fft.fft(x[a[:,None]+np.arange(1067)],3200)[:,k%3200]
     g*=np.exp(-2j*np.pi*(a[:,None]*(2393.5-f)/16+(a-starts)[:,None]*tones*15000/16e6))/1067
     return g,mask

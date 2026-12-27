@@ -10,5 +10,6 @@ struct C {
     C conj() const {return {x,-y};}
     float power() const {return x*x+y*y;}
 };
+extern int offsetHz;
 extern C bb[2048];
 }

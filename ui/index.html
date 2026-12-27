@@ -86,7 +86,7 @@ dialog{background:var(--panel);color:var(--fg);border:1px solid #343949;width:mi
 #replayNote summary{cursor:pointer;color:var(--lilac);font-weight:500}
 #replayNote p{padding:8px 0 0}
 #replayNote code{font:12px/1.7 var(--mono);color:var(--fg);display:block}
-#focus{margin:0 0 18px;padding:17px 22px}
+#si2,#focus{margin:0 0 18px;padding:17px 22px}
 #focus .between{flex-wrap:wrap}
 #focus .cap{color:var(--muted);font-size:12px}
 .watchPair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
@@ -112,6 +112,12 @@ dialog{background:var(--panel);color:var(--fg);border:1px solid #343949;width:mi
 <div><div class="caption">Country</div><div class="netdata" id="country">—</div></div>
 <div><div id="sibflag" class="caption">Waiting for SIB1</div><div id="sibtime" class="caption"></div></div>
 </section>
+<section class="card" id="si2">
+<div class="flex between"><h2>System information &middot; SIB2</h2><span id="siBadge" class="status"></span></div>
+<div class="watchPair">
+<div class="watch"><b>PCI 47 &nbsp; &middot; &nbsp; 2392.5 MHz</b><p id="siStage" aria-live="polite"></p><p id="siSched"></p></div>
+<div class="watch"><b id="siCount"></b><p id="siDetail"></p><details id="siExpand" hidden><summary>Decoded SIB2 fields</summary><pre style="overflow:auto;max-height:340px;white-space:pre-wrap;overflow-wrap:anywhere" id="siRaw"></pre></details></div>
+</div></section>
 <section class="card" id="focus" hidden>
 <div class="flex between"><h2>Live SIB1 attempts</h2><span class="cap">2392.5 MHz &middot; Targets appear in Live cells only after detection</span></div>
 <div class="watchPair">
@@ -303,6 +309,16 @@ function discover(s){
  }
 }
 function render(s){
+ const si=s.sib2||{},result=si.result,live=s.phase==='live'
+ el('siBadge').textContent=result?'CRC-24A passed':'Unverified'
+ el('siBadge').className=result?'status verified':'status'
+ el('siStage').textContent=live?si.stage:'Capture paused'
+ el('siSched').textContent=(si.schedule||'')+(si.schedule?.endsWith('SIB1')?' ? 40 ms every 160 ms':'')
+ el('siCount').textContent=(si.windows||0)+' subframes checked ? '+(si.grants||0)+' SI grants'
+ el('siDetail').textContent=result?'Last verified '+new Date(result.at*1000).toLocaleTimeString()+' ? Paging cycle '+result.data.radioResourceConfigCommon?.['pcch-Config']?.defaultPagingCycle:'No verified SIB2 yet. The Nano captures radio samples and this computer decodes them.'
+ el('siExpand').hidden=!result
+ el('siRaw').textContent=result?JSON.stringify(result.data,null,2):''
+
  discover(s)
  const old=state;state=s
  const offline=s.phase==='offline',busy=s.phase==='scanning'

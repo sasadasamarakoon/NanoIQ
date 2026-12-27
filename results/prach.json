@@ -1,0 +1,23 @@
+{
+  "format": 0,
+  "root": 129,
+  "cyclic_shift": 0,
+  "sample_rate_hz": 1920000,
+  "samples": 1920,
+  "iq_format": "int16 little-endian I,Q",
+  "cp_samples": 198,
+  "body_samples": 1536,
+  "zero_samples": 186,
+  "spacing_hz": 1250,
+  "active_bins": 839,
+  "prefix_matches": true,
+  "guard_zero": true,
+  "evm_percent": 0.0034116,
+  "peak_component": 19509,
+  "sha256": "c1807e5932c9c6695ba7f37f194b3676831a3915997c32a8a8d15083b4596e1d",
+  "passed": true,
+  "device": "COM12",
+  "generation_us": 18207,
+  "transport": "USB only",
+  "rf_transmitted": false
+}

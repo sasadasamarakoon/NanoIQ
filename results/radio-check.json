@@ -1,0 +1,10 @@
+{
+  "source_sha256": "c1807e5932c9c6695ba7f37f194b3676831a3915997c32a8a8d15083b4596e1d",
+  "test": "offline, unfiltered complex waveform comparison",
+  "body_us": 800,
+  "model_sample_rate_hz": 16000000,
+  "fixed_amplitude_floor_percent": 29.064,
+  "example_le_2m_gfsk_error_percent": 72.8978,
+  "note": "These are waveform errors, not a receiver detection test or an RF measurement.",
+  "radio_transmitted": false
+}

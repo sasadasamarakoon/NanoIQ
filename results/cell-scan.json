@@ -1,0 +1,47 @@
+{
+  "device": "COM12",
+  "started": 1798323428.946063,
+  "last": 1798323489.6076536,
+  "search": {
+    "freq": 2363.0,
+    "index": 21,
+    "total": 400
+  },
+  "cells": [
+    {
+      "freq": 2392.5,
+      "pci": 47,
+      "hits": 7,
+      "mibs": 7,
+      "networks": {
+        "413-11": {
+          "pci": "47",
+          "mcc": "413",
+          "mnc": "11",
+          "plmn": "413-11",
+          "crc": "3B1E3C",
+          "combined": 8,
+          "at": 1798323472.159588,
+          "name": "Dialog",
+          "country": "Sri Lanka"
+        }
+      },
+      "misses": 0,
+      "at": 1798323482.2418275,
+      "bw": "15",
+      "ports": 2,
+      "verified": 1798323482.2418275
+    }
+  ],
+  "network": {
+    "pci": "47",
+    "mcc": "413",
+    "mnc": "11",
+    "plmn": "413-11",
+    "crc": "3B1E3C",
+    "combined": 8,
+    "at": 1798323472.159588,
+    "name": "Dialog",
+    "country": "Sri Lanka"
+  }
+}

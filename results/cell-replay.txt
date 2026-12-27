@@ -1,0 +1,3 @@
+REPLAY PCI=47 MIB=8AFC00 CRC=AA37 PASS MHz=15 RB=75 ports=2 SFN=766 PHICH=normal Ng=1 score=822/1000 us=164555 NEAR PCI=46 MIB=8AFC00 CRC=AA37 PASS SFN=766
+REPLAY no valid MIB
+Both checks passed. Live reception resumed.

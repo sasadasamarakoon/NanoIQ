@@ -1,0 +1,15 @@
+burst_index,sss_score,accepted,payload,crc16,bandwidth_MHz,resource_blocks,ports,phich_duration,phich_Ng,sfn
+24,0.7914,True,8AC400,260B,15,75,2,normal,1,711
+26,0.8428,True,8AFC00,AA37,15,75,2,normal,1,766
+28,0.7498,True,8B3400,02FA,15,75,2,normal,1,822
+172,0.5896,True,8A8C00,A26E,15,75,2,normal,1,653
+188,0.7139,True,884000,9F37,15,75,2,normal,1,66
+191,0.5363,True,889400,46D4,15,75,2,normal,1,150
+195,0.7277,True,890400,690F,15,75,2,normal,1,261
+197,0.6443,True,893C00,E533,15,75,2,normal,1,318
+204,0.425,False,,,,,,,,
+207,0.7743,True,8A5000,F224,15,75,2,normal,1,592
+208,0.7518,True,8A6C00,B2DC,15,75,2,normal,1,621
+210,0.652,True,8AA400,2D21,15,75,2,normal,1,676
+213,0.3635,True,8AF400,239E,15,75,2,normal,1,759
+216,0.6817,True,8B4800,4FCE,15,75,2,normal,1,843

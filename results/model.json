@@ -1,0 +1,230 @@
+{
+  "test": "Digital model only. No RF transmission.",
+  "roots": [
+    129,
+    710,
+    140,
+    699,
+    120,
+    719,
+    210,
+    629
+  ],
+  "shifts_per_root": 839,
+  "body_samples": 12800,
+  "model_sample_rate": 16000000,
+  "model_sha256": "6e8f0d9a35344b631a517811a585e50b11a021193b25fca8ad160e2f2c646f8a",
+  "pulse_crosscheck_error_pct": 0.2964,
+  "waveform_error_pct": 66.0563,
+  "earlier": {
+    "frequency_trials": [
+      {
+        "hz": 0,
+        "winner": 129,
+        "shift": 0,
+        "correlation": 0.7725,
+        "correct": true
+      },
+      {
+        "hz": 250,
+        "winner": 129,
+        "shift": 0,
+        "correlation": 0.7277,
+        "correct": true
+      },
+      {
+        "hz": 500,
+        "winner": 129,
+        "shift": 0,
+        "correlation": 0.5932,
+        "correct": true
+      },
+      {
+        "hz": 750,
+        "winner": 129,
+        "shift": 826,
+        "correlation": 0.5734,
+        "correct": false
+      },
+      {
+        "hz": 1000,
+        "winner": 129,
+        "shift": 826,
+        "correlation": 0.7166,
+        "correct": false
+      },
+      {
+        "hz": 1250,
+        "winner": 129,
+        "shift": 826,
+        "correlation": 0.7722,
+        "correct": false
+      },
+      {
+        "hz": 2500,
+        "winner": 129,
+        "shift": 813,
+        "correlation": 0.772,
+        "correct": false
+      }
+    ],
+    "root": 129,
+    "shift": 0,
+    "correlation": 0.77246,
+    "power_in_839_bins_pct": 78.532,
+    "noise_sweep": {
+      "-18": 0,
+      "-16": 0,
+      "-14": 2,
+      "-12": 47,
+      "-9": 128
+    },
+    "noisy_matches": 128,
+    "noise_only_matches": 0,
+    "trials": 128,
+    "snr_db": -9.0,
+    "threshold": 0.2,
+    "waveform_error_pct": 72.8978
+  },
+  "ideal": {
+    "frequency_trials": [
+      {
+        "hz": 0,
+        "winner": 129,
+        "shift": 0,
+        "correlation": 1.0,
+        "correct": true
+      },
+      {
+        "hz": 250,
+        "winner": 129,
+        "shift": 0,
+        "correlation": 0.9363,
+        "correct": true
+      },
+      {
+        "hz": 500,
+        "winner": 129,
+        "shift": 0,
+        "correlation": 0.7589,
+        "correct": true
+      },
+      {
+        "hz": 750,
+        "winner": 129,
+        "shift": 826,
+        "correlation": 0.7567,
+        "correct": false
+      },
+      {
+        "hz": 1000,
+        "winner": 129,
+        "shift": 826,
+        "correlation": 0.935,
+        "correct": false
+      },
+      {
+        "hz": 1250,
+        "winner": 129,
+        "shift": 826,
+        "correlation": 0.9994,
+        "correct": false
+      },
+      {
+        "hz": 2500,
+        "winner": 129,
+        "shift": 813,
+        "correlation": 0.9988,
+        "correct": false
+      }
+    ],
+    "root": 129,
+    "shift": 0,
+    "correlation": 1.0,
+    "power_in_839_bins_pct": 100.0,
+    "noise_sweep": {
+      "-18": 1,
+      "-16": 4,
+      "-14": 67,
+      "-12": 124,
+      "-9": 128
+    },
+    "noisy_matches": 128,
+    "noise_only_matches": 0,
+    "trials": 128,
+    "snr_db": -9.0,
+    "threshold": 0.2
+  },
+  "approximation": {
+    "frequency_trials": [
+      {
+        "hz": 0,
+        "winner": 129,
+        "shift": 0,
+        "correlation": 0.8439,
+        "correct": true
+      },
+      {
+        "hz": 250,
+        "winner": 129,
+        "shift": 0,
+        "correlation": 0.7925,
+        "correct": true
+      },
+      {
+        "hz": 500,
+        "winner": 129,
+        "shift": 0,
+        "correlation": 0.6442,
+        "correct": true
+      },
+      {
+        "hz": 750,
+        "winner": 129,
+        "shift": 826,
+        "correlation": 0.6317,
+        "correct": false
+      },
+      {
+        "hz": 1000,
+        "winner": 129,
+        "shift": 826,
+        "correlation": 0.7857,
+        "correct": false
+      },
+      {
+        "hz": 1250,
+        "winner": 129,
+        "shift": 826,
+        "correlation": 0.8435,
+        "correct": false
+      },
+      {
+        "hz": 2500,
+        "winner": 129,
+        "shift": 813,
+        "correlation": 0.8434,
+        "correct": false
+      }
+    ],
+    "root": 129,
+    "shift": 0,
+    "correlation": 0.84389,
+    "power_in_839_bins_pct": 79.148,
+    "noise_sweep": {
+      "-18": 0,
+      "-16": 1,
+      "-14": 8,
+      "-12": 90,
+      "-9": 128
+    },
+    "noisy_matches": 128,
+    "noise_only_matches": 0,
+    "trials": 128,
+    "snr_db": -9.0,
+    "threshold": 0.2
+  },
+  "assumptions": "Nominal BT 0.5 and h 0.5. Known symbol rate, carrier and useful interval. No real packet framing or hardware impairments. Synthetic noise only.",
+  "port": "COM12",
+  "computation_us": 593968
+}

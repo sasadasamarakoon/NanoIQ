@@ -1,0 +1,18 @@
+{
+  "device": "COM12",
+  "pin": "D1 (RX / P1.10)",
+  "baud": 115200,
+  "framing": "8N1",
+  "voltage": 3.3,
+  "transport": "wired UART",
+  "rf_transmitted": false,
+  "tx_bytes": 7680,
+  "rx_bytes": 7680,
+  "duration_us": 667211,
+  "uart_errors": 0,
+  "tx_complete": true,
+  "same_pin_match": true,
+  "reference_match": true,
+  "readback_sha256": "c1807e5932c9c6695ba7f37f194b3676831a3915997c32a8a8d15083b4596e1d",
+  "waveform_check": true
+}

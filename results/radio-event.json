@@ -1,0 +1,31 @@
+{
+  "device": "Nano 33 BLE / COM12",
+  "type": "Single 2.4 GHz private GFSK test packet",
+  "symbols_checked": 1808,
+  "matches_saved_model_decisions": true,
+  "source_model_sha256": "6e8f0d9a35344b631a517811a585e50b11a021193b25fca8ad160e2f2c646f8a",
+  "raw_event_report": "REPORT MHZ=2440 POWER=-40 MODE=4 LENGTH=226 READY=1 ADDRESS=1 PAYLOAD=1 END=1 DISABLED=1 STATE=0 US=938",
+  "radio": {
+    "MHZ": 2440,
+    "POWER": -40,
+    "MODE": 4,
+    "LENGTH": 226,
+    "READY": 1,
+    "ADDRESS": 1,
+    "PAYLOAD": 1,
+    "END": 1,
+    "DISABLED": 1,
+    "STATE": 0,
+    "US": 938
+  },
+  "power_unit": "dBm register setting",
+  "nominal_duration_us": 928,
+  "external_rf_measurement": false,
+  "cellular_registration_attempted": false,
+  "lte_carrier_used": false,
+  "meaning": "One fixed private burst using the Bluetooth LE 2M physical modulation on the 2.4 GHz band. The payload follows the modeled signs. Radio events are internal. No external measurement, LTE registration or carrier transmission.",
+  "scanner_restored": true,
+  "scanner_replay_passed": true,
+  "scanner_firmware_sha256": "8c5568b0baa58d7528583f74c1b46a5cedbfb23d793d6b1b81557f7ddfb05fde",
+  "temporary_test_firmware_sha256": "5356a7a2e1d7a26db74a415efba027cdbd9a0b43825826afe8b96d32469c348a"
+}
